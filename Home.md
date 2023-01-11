@@ -1,10 +1,12 @@
 # heading 1
 here is my text.
+
 ## my heading 2
-<div align = "left">
-<a href = "https://www.youtube.com/watch?v=w03OMnNpc4s">
-<img src="https://www.youtube.com/watch?v=w03OMnNpc4s/o.jpg" style="width:100%;">
-</a>
+
+<div align="left">
+            <a href="https://www.youtube.com/watch?v=w03OMnNpc4s">
+                         <img src="https://www.youtube.com/watch?v=w03OMnNpc4s.jpg" style="width:100%;">
+            </a>
 </div>
 
 |HEADING| TEXT|ok|
