@@ -8,3 +8,5 @@ here is my text.
 |side headings| text 2|
 
 ### heading 3
+
+[click on the link to reach me](mailto:arathimenon98@gmail.com)
